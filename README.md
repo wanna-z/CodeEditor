@@ -14,8 +14,8 @@ Android 代码编辑器
 ## 预览
 [//]: # (![Screenshot]&#40;./images/preview.png&#41;)
 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-  <img src="./images/preview.png" alt="预览图1" width="30%">
-  <img src="./images/preview.gif" alt="预览图2" width="50%">
+  <!-- <img src="./images/preview.png" alt="预览图1" width="30%"> -->
+  <img src="./images/preview.gif" alt="预览图2" width="30%">
 </div>
 
 ## 项目结构
