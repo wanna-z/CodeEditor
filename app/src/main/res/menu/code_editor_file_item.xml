@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_copy_path" android:title="复制路径" />
+    <item android:id="@+id/action_rename" android:title="重命名" />
+    <item android:id="@+id/action_delete" android:title="删除" />
+</menu>

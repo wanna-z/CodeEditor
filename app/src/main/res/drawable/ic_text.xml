@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="@color/menu_tool_icon_color"
+        android:pathData="M5,3c-1.11,0 -2,0.89 -2,2v14c0,1.11 0.89,2 2,2h14c1.11,0 2,-0.89 2,-2L21,5c0,-1.11 -0.89,-2 -2,-2zM5,5h14v14L5,19zM7,7v2h10L17,7zM7,11v2h10v-2zM7,15v2h7v-2z" />
+
+</vector>

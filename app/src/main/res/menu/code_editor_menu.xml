@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- 打开按钮 -->
+    <item
+        android:id="@+id/action_open"
+        android:icon="@drawable/ic_open"
+        android:title="打开"
+        android:orderInCategory="10"
+        app:showAsAction="always"/>
+
+    <!-- 运行按钮 -->
+    <item
+        android:id="@+id/action_run"
+        android:icon="@drawable/ic_run"
+        android:title="运行"
+        android:orderInCategory="10"
+        app:showAsAction="always"/>
+
+    <!-- 撤销按钮 -->
+    <item
+        android:id="@+id/action_undo"
+        android:icon="@drawable/ic_undo"
+        android:title="撤销"
+        android:orderInCategory="20"
+        app:showAsAction="always"/>
+
+    <!-- 恢复按钮 -->
+    <item
+        android:id="@+id/action_redo"
+        android:icon="@drawable/ic_redo"
+        android:title="恢复"
+        android:orderInCategory="30"
+        app:showAsAction="always"/>
+
+    <!-- 保存按钮 -->
+    <item
+        android:id="@+id/action_save"
+        android:icon="@drawable/ic_save"
+        android:title="另存为"
+        android:orderInCategory="40"
+        app:showAsAction="always"/>
+
+    <!-- 菜单按钮 -->
+    <item
+        android:id="@+id/action_menu"
+        android:icon="@drawable/ic_menu"
+        android:title="菜单"
+        android:orderInCategory="80"
+        app:showAsAction="always"/>
+</menu>

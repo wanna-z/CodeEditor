@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="text_color">#1D1B20</color>
+    <color name="code_editor_background_color">#FEF7FF</color>
+    <color name="code_completion_window_stroke_color">#79747E</color>
+    <color name="code_completion_window_background_color">#FBF4FC</color>
+    <color name="code_completion_window_ripple_color">#E6E0E9</color>
+    <color name="code_completion_window_type_background_color">#E6E0E9</color>
+    <!-- 高亮行背景颜色 -->
+    <color name="highlighted_line_background_color">#E6E0E9</color>
+    <color name="line_number_text_color">#A0A0A0</color>
+    <color name="line_number_divider_color">#D6D1DA</color>
+    <color name="line_number_divider_highlight_color">#6600645A</color>
+    <color name="line_number_area_background_color">#F9F4FD</color>
+    <color name="selection_background_color">#6634AADC</color>
+    <color name="scrollbar_background_color">#55666666</color>
+    <color name="scroll_thumb_color">#757575</color>
+    <color name="scroll_thumb_highlight_color">#880066FF</color>
+    <color name="search_result_background_color">#66FFA500</color>
+    <color name="magnifier_shadow_color">#80000000</color>
+    <color name="divider_color">#CAC4D0</color>
+
+    <!-- 语法高亮颜色 -->
+    <color name="keyword_color">#0023B4</color>
+    <color name="string_color">#388E3C</color>
+    <color name="comment_color">#8C8C8C</color>
+    <color name="regex_color">#4A3E8B</color>
+    <color name="type_color">#3F47A1</color>
+    <color name="tag_color">#CAA520</color>
+    <color name="unit_color">#E65100</color>
+    <color name="property_color">#6A1B9A</color>
+    <color name="character_color">#2E7D32</color>
+    <color name="number_color">#1565C0</color>
+    <color name="annotation_color">#808000</color>
+    <color name="object_type_color">#8D8D1A</color>
+    <color name="keyword_type_color">#800000</color>
+    <color name="key_color">#B8860B</color>         <!-- JSON键颜色 -->
+    <color name="label_color">#7050E0</color>+
+
+    <color name="xml_tag_color">#0030B3</color>
+    <color name="xml_property_color">#174AD4</color>
+    <color name="xml_namespace_color">#871094</color>
+
+    <color name="actionbar_color">#F3EDF7</color>
+    <color name="file_info_text_color">#1D1B20</color>
+    <color name="tool_icon_color">#1D1B20</color>
+    <color name="menu_tool_icon_color">#1D1B20</color>
+    <color name="popup_menu_background_color">#FEF7FF</color>
+
+</resources>

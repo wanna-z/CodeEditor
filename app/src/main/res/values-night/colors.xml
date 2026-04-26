@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="keyword_color">#0B9AFF</color>
+    <color name="number_color">#7DA4FF</color>
+    <color name="type_color">#6C8EFF</color>
+    <color name="string_color">#4CAF50</color>
+    <color name="character_color">#4CAF50</color>
+    <color name="comment_color">#9E9E9E</color>
+    <color name="regex_color">#9FA8DA</color>
+    <color name="tag_color">#E8BF6A</color>
+    <color name="property_color">#9876AA</color>
+    <color name="unit_color">#FF9800</color>
+    <color name="key_color">#D8BF6A</color>
+    <color name="keyword_type_color">#FF5252</color>
+    <color name="label_color">#B9A2FF</color>
+
+    <color name="xml_tag_color">#5A8CFF</color>
+    <color name="xml_property_color">#6E9AFF</color>
+    <color name="xml_namespace_color">#C76ED6</color>
+
+    <color name="text_color">#E6E0E9</color>
+    <color name="selection_background_color">#664EB3FF</color>
+    <color name="scrollbar_background_color">#77AAAAAA</color>
+    <color name="scroll_thumb_color">#AAAAAA</color>
+    <color name="scroll_thumb_highlight_color">#880066FF</color>
+    <color name="highlighted_line_background_color">#49454F</color>
+    <color name="line_number_text_color">#C0C0C0</color>
+    <color name="line_number_divider_color">#3D3844</color>
+    <color name="line_number_divider_highlight_color">#99A0EEDD</color>
+    <color name="line_number_area_background_color">#1C1822</color>
+    <color name="code_editor_background_color">#141218</color>
+    <color name="code_completion_window_stroke_color">#938F99</color>
+    <color name="code_completion_window_background_color">#2C2731</color>
+    <color name="code_completion_window_ripple_color">#49454F</color>
+    <color name="code_completion_window_type_background_color">#49454F</color>
+    <color name="search_result_background_color">#66DDA500</color>
+    <color name="magnifier_shadow_color">#40FFFFFF</color>
+    <color name="divider_color">#49454F</color>
+
+
+    <color name="actionbar_color">#211F26</color>
+    <color name="file_info_text_color">#E6E0E9</color>
+    <color name="tool_icon_color">#E6E0E9</color>
+    <color name="menu_tool_icon_color">#E6E0E9</color>
+    <color name="popup_menu_background_color">#141218</color>
+
+</resources>

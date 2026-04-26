@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/code_editor_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- 文件信息栏 -->
+        <LinearLayout
+            android:id="@+id/file_info_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/code_editor_background_color"
+            android:paddingHorizontal="10dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 左侧：文件名 -->
+            <TextView
+                android:id="@+id/tv_file_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/file_info_text_color"
+                android:text="untitled"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textSize="13sp"/>
+
+            <!-- 中间：光标位置 -->
+            <TextView
+                android:id="@+id/tv_cursor_position"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:textColor="@color/file_info_text_color"
+                android:text="0:0"
+                android:textSize="13sp"/>
+
+            <!-- 右侧：文件编码 -->
+            <TextView
+                android:id="@+id/tv_file_encoding"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:textColor="@color/file_info_text_color"
+                android:text="UTF-8"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider_color"
+                />
+
+            <!-- 代码编辑器 -->
+            <com.app.codeeditor.CustomEditView
+                android:id="@+id/code_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@color/code_editor_background_color" />
+
+            <LinearLayout
+                android:id="@+id/shortcut_toolbar_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- 顶部边框线 -->
+                <View
+                    android:id="@+id/shortcut_toolbar_top_divider"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/divider_color" />
+
+                <!-- 快捷工具栏 -->
+                <com.app.codeeditor.ShortcutToolbarView
+                    android:id="@+id/shortcut_toolbar_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none"
+                    android:background="@color/code_editor_background_color" />
+
+                <!-- 功能面板容器 -->
+                <LinearLayout
+                    android:id="@+id/function_panel_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:background="@color/code_editor_background_color">
+
+                    <!-- 面板顶部边框 -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/divider_color" />
+
+                    <!-- 第一行：搜索结果计数和搜索输入框 -->
+                    <LinearLayout
+                        android:id="@+id/search_panel_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="8dp"
+                        android:gravity="center_vertical">
+
+                        <!-- 搜索结果计数 -->
+                        <TextView
+                            android:id="@+id/tv_search_count"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="8dp"
+                            android:text="无搜索结果"
+                            android:textColor="?attr/colorOnSurfaceVariant"
+                            android:minWidth="40dp"
+                            android:gravity="center" />
+
+                        <!-- 搜索输入框 -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/search_input_layout"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginEnd="8dp">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/et_search_input"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:hint="搜索..."
+                                android:inputType="textMultiLine"
+                                android:maxLines="3"
+                                android:scrollbars="vertical"/>
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </LinearLayout>
+
+                    <!-- 第二行：搜索按钮和选项 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <!-- 上一个按钮 -->
+                        <TextView
+                            android:id="@+id/search_prev"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="上一个"
+                            android:textSize="16sp"
+                            android:textAlignment="center"
+                            android:background="?attr/selectableItemBackground"
+                            android:padding="10dp" />
+
+                        <!-- 下一个按钮 -->
+                        <TextView
+                            android:id="@+id/search_next"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="下一个"
+                            android:textSize="16sp"
+                            android:textAlignment="center"
+                            android:background="?attr/selectableItemBackground"
+                            android:padding="10dp" />
+
+                        <TextView
+                            android:id="@+id/case_sensitive"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Cc"
+                            android:textSize="16sp"
+                            android:textAlignment="center"
+                            android:padding="10dp" />
+
+                        <!-- 全词匹配选项 -->
+                        <TextView
+                            android:id="@+id/whole_word"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="W"
+                            android:textSize="16sp"
+                            android:textAlignment="center"
+                            android:padding="10dp" />
+
+                        <TextView
+                            android:id="@+id/tv_close"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="x"
+                            android:textSize="16sp"
+                            android:textAlignment="center"
+                            android:textColor="@android:color/holo_blue_dark"
+                            android:background="?attr/selectableItemBackground"
+                            android:padding="10dp" />
+
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 侧边抽屉菜单 -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:maxWidth="260dp"
+        android:background="@color/code_editor_background_color" />
+</androidx.drawerlayout.widget.DrawerLayout>

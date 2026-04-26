@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 功能菜单PopupWindow弹出样式 -->
+    <style name="SelectionMenuPopAnimStyle" parent="android:Widget">
+        <item name="android:windowEnterAnimation">@anim/pop_in</item>
+        <item name="android:windowExitAnimation">@anim/pop_out</item>
+    </style>
+
+    <!-- 代码补全菜单PopupWindow弹出样式 -->
+    <style name="CodeCompletionPopupAnimation" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/popup_enter</item>
+        <item name="android:windowExitAnimation">@anim/popup_exit</item>
+    </style>
+
+    <style name="MyPopupMenuStyle" parent="Widget.Material3.PopupMenu">
+        <!-- 背景 -->
+        <item name="popupMenuBackground">@color/popup_menu_background_color</item>
+        <item name="android:textColor">@color/text_color</item>
+    </style>
+
+</resources>
+

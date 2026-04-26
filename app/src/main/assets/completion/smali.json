@@ -1,0 +1,2028 @@
+{
+  "caseSensitive": true,
+  "items": [
+    {
+      "name": "B",
+      "type": "type",
+      "returnType": null,
+      "description": "byte type",
+      "insertText": "B"
+    },
+    {
+      "name": "S",
+      "type": "type",
+      "returnType": null,
+      "description": "short type",
+      "insertText": "S"
+    },
+    {
+      "name": "C",
+      "type": "type",
+      "returnType": null,
+      "description": "char type",
+      "insertText": "C"
+    },
+    {
+      "name": "D",
+      "type": "type",
+      "returnType": null,
+      "description": "double type",
+      "insertText": "D"
+    },
+    {
+      "name": "V",
+      "type": "type",
+      "returnType": null,
+      "description": "void type",
+      "insertText": "V"
+    },
+    {
+      "name": "F",
+      "type": "type",
+      "returnType": null,
+      "description": "float type",
+      "insertText": "F"
+    },
+    {
+      "name": "I",
+      "type": "type",
+      "returnType": null,
+      "description": "int type",
+      "insertText": "I"
+    },
+    {
+      "name": "Z",
+      "type": "type",
+      "returnType": null,
+      "description": "boolean type",
+      "insertText": "Z"
+    },
+    {
+      "name": "J",
+      "type": "type",
+      "returnType": null,
+      "description": "long type",
+      "insertText": "J"
+    },
+    {
+      "name": "aget-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget-object"
+    },
+    {
+      "name": "not-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "not-long"
+    },
+    {
+      "name": "iput-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-byte"
+    },
+    {
+      "name": "rem-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-long"
+    },
+    {
+      "name": "and-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "and-int\/2addr"
+    },
+    {
+      "name": "if-nez",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-nez"
+    },
+    {
+      "name": "const-class",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-class"
+    },
+    {
+      "name": "const-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-wide"
+    },
+    {
+      "name": "sub-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-double"
+    },
+    {
+      "name": "aput-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput-byte"
+    },
+    {
+      "name": "and-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "and-long"
+    },
+    {
+      "name": "iget-wide-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-wide-quick"
+    },
+    {
+      "name": "move-result-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-result-wide"
+    },
+    {
+      "name": "move\/from16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move\/from16"
+    },
+    {
+      "name": "goto\/32",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "goto\/32"
+    },
+    {
+      "name": "double-to-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "double-to-int"
+    },
+    {
+      "name": "execute-inline",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "execute-inline"
+    },
+    {
+      "name": "sget",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget"
+    },
+    {
+      "name": "iput",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput"
+    },
+    {
+      "name": "invoke-super-quick\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-super-quick\/range"
+    },
+    {
+      "name": "xor-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "xor-long"
+    },
+    {
+      "name": "cmpg-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "cmpg-float"
+    },
+    {
+      "name": "aget-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget-char"
+    },
+    {
+      "name": "float-to-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "float-to-long"
+    },
+    {
+      "name": "const\/4",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const\/4"
+    },
+    {
+      "name": "invoke-direct",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-direct"
+    },
+    {
+      "name": "invoke-virtual-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-virtual-quick"
+    },
+    {
+      "name": "xor-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "xor-int\/lit16"
+    },
+    {
+      "name": "iput-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-wide"
+    },
+    {
+      "name": "monitor-enter",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "monitor-enter"
+    },
+    {
+      "name": "div-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-int\/lit8"
+    },
+    {
+      "name": "if-gez",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-gez"
+    },
+    {
+      "name": "invoke-virtual-quick\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-virtual-quick\/range"
+    },
+    {
+      "name": "iput-wide-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-wide-quick"
+    },
+    {
+      "name": "iget-object-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-object-quick"
+    },
+    {
+      "name": "iput-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-object"
+    },
+    {
+      "name": "int-to-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "int-to-short"
+    },
+    {
+      "name": "div-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-long"
+    },
+    {
+      "name": "const-string\/jumbo",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-string\/jumbo"
+    },
+    {
+      "name": "invoke-interface",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-interface"
+    },
+    {
+      "name": "add-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-float"
+    },
+    {
+      "name": "rem-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-int\/lit16"
+    },
+    {
+      "name": "rem-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-double"
+    },
+    {
+      "name": "array-length",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "array-length"
+    },
+    {
+      "name": "int-to-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "int-to-byte"
+    },
+    {
+      "name": "xor-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "xor-int\/2addr"
+    },
+    {
+      "name": "if-gt",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-gt"
+    },
+    {
+      "name": "sub-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-int"
+    },
+    {
+      "name": "iput-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-short"
+    },
+    {
+      "name": "invoke-static",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-static"
+    },
+    {
+      "name": "rem-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-int\/2addr"
+    },
+    {
+      "name": "and-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "and-int"
+    },
+    {
+      "name": "throw",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "throw"
+    },
+    {
+      "name": "add-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-int\/lit16"
+    },
+    {
+      "name": "const\/16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const\/16"
+    },
+    {
+      "name": "aget-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget-byte"
+    },
+    {
+      "name": "sparse-switch",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sparse-switch"
+    },
+    {
+      "name": "if-ge",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-ge"
+    },
+    {
+      "name": "div-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-int\/lit16"
+    },
+    {
+      "name": "aput-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput-wide"
+    },
+    {
+      "name": "iget",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget"
+    },
+    {
+      "name": "cmpl-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "cmpl-float"
+    },
+    {
+      "name": "sub-float\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-float\/2addr"
+    },
+    {
+      "name": "if-eqz",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-eqz"
+    },
+    {
+      "name": "sub-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-int\/2addr"
+    },
+    {
+      "name": "sget-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget-object"
+    },
+    {
+      "name": "add-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-long\/2addr"
+    },
+    {
+      "name": "shl-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shl-long\/2addr"
+    },
+    {
+      "name": "float-to-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "float-to-double"
+    },
+    {
+      "name": "mul-double\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-double\/2addr"
+    },
+    {
+      "name": "or-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "or-int\/2addr"
+    },
+    {
+      "name": "sub-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-long\/2addr"
+    },
+    {
+      "name": "rem-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-long\/2addr"
+    },
+    {
+      "name": "invoke-direct\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-direct\/range"
+    },
+    {
+      "name": "if-gtz",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-gtz"
+    },
+    {
+      "name": "neg-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "neg-long"
+    },
+    {
+      "name": "sub-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-long"
+    },
+    {
+      "name": "filled-new-array",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "filled-new-array"
+    },
+    {
+      "name": "move-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-object"
+    },
+    {
+      "name": "filled-new-array\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "filled-new-array\/range"
+    },
+    {
+      "name": "if-eq",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-eq"
+    },
+    {
+      "name": "invoke-polymorphic\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-polymorphic\/range"
+    },
+    {
+      "name": "iput-object-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-object-quick"
+    },
+    {
+      "name": "or-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "or-long\/2addr"
+    },
+    {
+      "name": "int-to-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "int-to-double"
+    },
+    {
+      "name": "check-cast",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "check-cast"
+    },
+    {
+      "name": "return-void",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Return instruction",
+      "insertText": "return-void"
+    },
+    {
+      "name": "shr-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shr-long\/2addr"
+    },
+    {
+      "name": "instance-of",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "instance-of"
+    },
+    {
+      "name": "double-to-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "double-to-long"
+    },
+    {
+      "name": "invoke-super\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-super\/range"
+    },
+    {
+      "name": "or-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "or-int"
+    },
+    {
+      "name": "const",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const"
+    },
+    {
+      "name": "shr-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shr-int\/lit8"
+    },
+    {
+      "name": "move-exception",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-exception"
+    },
+    {
+      "name": "mul-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-int\/lit16"
+    },
+    {
+      "name": "sput-boolean",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput-boolean"
+    },
+    {
+      "name": "rem-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-int"
+    },
+    {
+      "name": "nop",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "nop"
+    },
+    {
+      "name": "xor-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "xor-int"
+    },
+    {
+      "name": "aget-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget-short"
+    },
+    {
+      "name": "int-to-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "int-to-char"
+    },
+    {
+      "name": "iput-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-char"
+    },
+    {
+      "name": "sub-double\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-double\/2addr"
+    },
+    {
+      "name": "mul-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-long\/2addr"
+    },
+    {
+      "name": "iput-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-quick"
+    },
+    {
+      "name": "invoke-super-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-super-quick"
+    },
+    {
+      "name": "iget-boolean",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-boolean"
+    },
+    {
+      "name": "rsub-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "rsub-int"
+    },
+    {
+      "name": "goto\/16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "goto\/16"
+    },
+    {
+      "name": "aput-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput-char"
+    },
+    {
+      "name": "div-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-float"
+    },
+    {
+      "name": "invoke-polymorphic",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-polymorphic"
+    },
+    {
+      "name": "move-result",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-result"
+    },
+    {
+      "name": "mul-float\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-float\/2addr"
+    },
+    {
+      "name": "mul-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-double"
+    },
+    {
+      "name": "div-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-int"
+    },
+    {
+      "name": "packed-switch",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "packed-switch"
+    },
+    {
+      "name": "aput-boolean",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput-boolean"
+    },
+    {
+      "name": "ushr-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "ushr-long\/2addr"
+    },
+    {
+      "name": "aget-boolean",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget-boolean"
+    },
+    {
+      "name": "invoke-super",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-super"
+    },
+    {
+      "name": "const-wide\/16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-wide\/16"
+    },
+    {
+      "name": "aput",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput"
+    },
+    {
+      "name": "not-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "not-int"
+    },
+    {
+      "name": "sget-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget-char"
+    },
+    {
+      "name": "long-to-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "long-to-float"
+    },
+    {
+      "name": "return-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Return instruction",
+      "insertText": "return-object"
+    },
+    {
+      "name": "ushr-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "ushr-long"
+    },
+    {
+      "name": "add-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-int\/lit8"
+    },
+    {
+      "name": "or-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "or-long"
+    },
+    {
+      "name": "div-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-long\/2addr"
+    },
+    {
+      "name": "or-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "or-int\/lit16"
+    },
+    {
+      "name": "shl-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shl-int"
+    },
+    {
+      "name": "add-float\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-float\/2addr"
+    },
+    {
+      "name": "neg-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "neg-double"
+    },
+    {
+      "name": "invoke-static\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-static\/range"
+    },
+    {
+      "name": "neg-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "neg-int"
+    },
+    {
+      "name": "rem-float\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-float\/2addr"
+    },
+    {
+      "name": "move-wide\/from16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-wide\/from16"
+    },
+    {
+      "name": "move\/16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move\/16"
+    },
+    {
+      "name": "cmp-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "cmp-long"
+    },
+    {
+      "name": "add-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-int\/2addr"
+    },
+    {
+      "name": "shl-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shl-int\/lit8"
+    },
+    {
+      "name": "aget-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget-wide"
+    },
+    {
+      "name": "int-to-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "int-to-float"
+    },
+    {
+      "name": "aput-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput-object"
+    },
+    {
+      "name": "sput-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput-short"
+    },
+    {
+      "name": "goto",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "goto"
+    },
+    {
+      "name": "sget-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget-byte"
+    },
+    {
+      "name": "move-result-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-result-object"
+    },
+    {
+      "name": "sput-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput-wide"
+    },
+    {
+      "name": "div-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-int\/2addr"
+    },
+    {
+      "name": "sget-boolean",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget-boolean"
+    },
+    {
+      "name": "iget-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-object"
+    },
+    {
+      "name": "invoke-virtual\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-virtual\/range"
+    },
+    {
+      "name": "iget-quick",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-quick"
+    },
+    {
+      "name": "shr-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shr-long"
+    },
+    {
+      "name": "sput-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput-byte"
+    },
+    {
+      "name": "iget-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-wide"
+    },
+    {
+      "name": "div-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-double"
+    },
+    {
+      "name": "move-object\/from16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-object\/from16"
+    },
+    {
+      "name": "shl-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shl-long"
+    },
+    {
+      "name": "new-array",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "new-array"
+    },
+    {
+      "name": "aget",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aget"
+    },
+    {
+      "name": "return",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Return instruction",
+      "insertText": "return"
+    },
+    {
+      "name": "float-to-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "float-to-int"
+    },
+    {
+      "name": "move-object\/16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-object\/16"
+    },
+    {
+      "name": "and-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "and-int\/lit8"
+    },
+    {
+      "name": "sput",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput"
+    },
+    {
+      "name": "add-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-double"
+    },
+    {
+      "name": "cmpl-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "cmpl-double"
+    },
+    {
+      "name": "sget-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget-wide"
+    },
+    {
+      "name": "iput-boolean",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iput-boolean"
+    },
+    {
+      "name": "if-ne",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-ne"
+    },
+    {
+      "name": "if-lez",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-lez"
+    },
+    {
+      "name": "cmpg-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "cmpg-double"
+    },
+    {
+      "name": "iget-byte",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-byte"
+    },
+    {
+      "name": "const\/high16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const\/high16"
+    },
+    {
+      "name": "rem-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-float"
+    },
+    {
+      "name": "invoke-interface\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-interface\/range"
+    },
+    {
+      "name": "mul-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-int\/2addr"
+    },
+    {
+      "name": "and-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "and-long\/2addr"
+    },
+    {
+      "name": "shr-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shr-int"
+    },
+    {
+      "name": "if-ltz",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-ltz"
+    },
+    {
+      "name": "div-double\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-double\/2addr"
+    },
+    {
+      "name": "or-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "or-int\/lit8"
+    },
+    {
+      "name": "neg-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "neg-float"
+    },
+    {
+      "name": "invoke-direct-empty",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-direct-empty"
+    },
+    {
+      "name": "aput-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "aput-short"
+    },
+    {
+      "name": "div-float\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "div-float\/2addr"
+    },
+    {
+      "name": "invoke-custom\/range",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-custom\/range"
+    },
+    {
+      "name": "double-to-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "double-to-float"
+    },
+    {
+      "name": "invoke-custom",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-custom"
+    },
+    {
+      "name": "add-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-long"
+    },
+    {
+      "name": "mul-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-int\/lit8"
+    },
+    {
+      "name": "add-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-int"
+    },
+    {
+      "name": "const-wide\/high16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-wide\/high16"
+    },
+    {
+      "name": "move-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-wide"
+    },
+    {
+      "name": "xor-long\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "xor-long\/2addr"
+    },
+    {
+      "name": "const-string",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-string"
+    },
+    {
+      "name": "monitor-exit",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "monitor-exit"
+    },
+    {
+      "name": "iget-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-char"
+    },
+    {
+      "name": "sget-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sget-short"
+    },
+    {
+      "name": "if-lt",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-lt"
+    },
+    {
+      "name": "mul-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-int"
+    },
+    {
+      "name": "and-int\/lit16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "and-int\/lit16"
+    },
+    {
+      "name": "sput-char",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput-char"
+    },
+    {
+      "name": "rem-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-int\/lit8"
+    },
+    {
+      "name": "mul-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-float"
+    },
+    {
+      "name": "rsub-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "rsub-int\/lit8"
+    },
+    {
+      "name": "sput-object",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "sput-object"
+    },
+    {
+      "name": "invoke-virtual",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Invoke method instruction",
+      "insertText": "invoke-virtual"
+    },
+    {
+      "name": "iget-short",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "iget-short"
+    },
+    {
+      "name": "shl-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shl-int\/2addr"
+    },
+    {
+      "name": "const-wide\/32",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Constant value instruction",
+      "insertText": "const-wide\/32"
+    },
+    {
+      "name": "if-le",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Conditional jump instruction",
+      "insertText": "if-le"
+    },
+    {
+      "name": "ushr-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "ushr-int"
+    },
+    {
+      "name": "move",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move"
+    },
+    {
+      "name": "long-to-double",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "long-to-double"
+    },
+    {
+      "name": "fill-array-data",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "fill-array-data"
+    },
+    {
+      "name": "sub-float",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "sub-float"
+    },
+    {
+      "name": "int-to-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "int-to-long"
+    },
+    {
+      "name": "ushr-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "ushr-int\/lit8"
+    },
+    {
+      "name": "ushr-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "ushr-int\/2addr"
+    },
+    {
+      "name": "new-instance",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Smali instruction",
+      "insertText": "new-instance"
+    },
+    {
+      "name": "mul-long",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "mul-long"
+    },
+    {
+      "name": "move-wide\/16",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Move data instruction",
+      "insertText": "move-wide\/16"
+    },
+    {
+      "name": "return-wide",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Return instruction",
+      "insertText": "return-wide"
+    },
+    {
+      "name": "shr-int\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "shr-int\/2addr"
+    },
+    {
+      "name": "add-double\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "add-double\/2addr"
+    },
+    {
+      "name": "rem-double\/2addr",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "rem-double\/2addr"
+    },
+    {
+      "name": "xor-int\/lit8",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Arithmetic\/logical instruction",
+      "insertText": "xor-int\/lit8"
+    },
+    {
+      "name": "long-to-int",
+      "type": "opcode",
+      "returnType": null,
+      "description": "Type conversion instruction",
+      "insertText": "long-to-int"
+    },
+    {
+      "name": "annotation",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "annotation"
+    },
+    {
+      "name": "synchronized",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "synchronized"
+    },
+    {
+      "name": "private",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "private"
+    },
+    {
+      "name": "static",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "static"
+    },
+    {
+      "name": "constructor",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "constructor"
+    },
+    {
+      "name": "volatile",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "volatile"
+    },
+    {
+      "name": "abstract",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "abstract"
+    },
+    {
+      "name": "strictfp",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "strictfp"
+    },
+    {
+      "name": "interface",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "interface"
+    },
+    {
+      "name": "declared-synchronized",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "declared-synchronized"
+    },
+    {
+      "name": "enum",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "enum"
+    },
+    {
+      "name": "synthetic",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "synthetic"
+    },
+    {
+      "name": "public",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "public"
+    },
+    {
+      "name": "protected",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "protected"
+    },
+    {
+      "name": "native",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "native"
+    },
+    {
+      "name": "transient",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "transient"
+    },
+    {
+      "name": "final",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "final"
+    },
+    {
+      "name": "bridge",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "bridge"
+    },
+    {
+      "name": "varargs",
+      "type": "keyword",
+      "returnType": null,
+      "description": "",
+      "insertText": "varargs"
+    },
+    {
+      "name": ".sparse-switch",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".sparse-switch"
+    },
+    {
+      "name": ".field",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".field"
+    },
+    {
+      "name": ".subannotation",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".subannotation"
+    },
+    {
+      "name": ".catchall",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".catchall"
+    },
+    {
+      "name": ".super",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".super"
+    },
+    {
+      "name": ".end annotation",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end annotation"
+    },
+    {
+      "name": ".array-data",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".array-data"
+    },
+    {
+      "name": ".param",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".param"
+    },
+    {
+      "name": ".end param",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end param"
+    },
+    {
+      "name": ".prologue",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".prologue"
+    },
+    {
+      "name": ".catch",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".catch"
+    },
+    {
+      "name": ".implements",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".implements"
+    },
+    {
+      "name": ".line",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".line"
+    },
+    {
+      "name": ".enum",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".enum"
+    },
+    {
+      "name": ".local",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".local"
+    },
+    {
+      "name": ".registers",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".registers"
+    },
+    {
+      "name": ".end array-data",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end array-data"
+    },
+    {
+      "name": ".end sparse-switch",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end sparse-switch"
+    },
+    {
+      "name": ".source",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".source"
+    },
+    {
+      "name": ".method",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".method"
+    },
+    {
+      "name": ".class",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".class"
+    },
+    {
+      "name": ".end packed-switch",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end packed-switch"
+    },
+    {
+      "name": ".packed-switch",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".packed-switch"
+    },
+    {
+      "name": ".end enum",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end enum"
+    },
+    {
+      "name": ".annotation",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".annotation"
+    },
+    {
+      "name": ".end",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end"
+    },
+    {
+      "name": ".end subannotation",
+      "type": "directive",
+      "returnType": null,
+      "description": "Smali directive",
+      "insertText": ".end subannotation"
+    }
+  ]
+}
